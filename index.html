@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Global Best Products LLC | Innovación Industrial</title>
+  <meta name="description" content="Global Best Products LLC: innovación tecnológica e implementación industrial. Oficinas en Florida, Hidalgo (TX) y Monterrey (NL)."/>
+  <meta name="theme-color" content="#0A2540"/>
+  <link rel="icon" href="assets/logo.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { primary:'#0A2540', titan:'#4b5563', gold:'#D4AF37' } } } };
+  </script>
+  <style>
+    .hero-bg { background: url('assets/hero-bg.svg') center/cover no-repeat; }
+    .industrial-grid { background: url('assets/industrial-grid.svg') center/cover no-repeat; }
+  </style>
+</head>
+<body class="bg-white text-slate-800 antialiased">
+  <header class="fixed top-0 inset-x-0 z-50 border-b border-slate-200/60 bg-white/80 backdrop-blur">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <img src="assets/logo.png" alt="Global Best Products LLC" class="h-10 w-auto" />
+        <span class="font-semibold tracking-wide">Global Best Products LLC</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm">
+        <a href="#divisiones" class="hover:text-primary">Divisiones</a>
+        <a href="#presencia" class="hover:text-primary">Presencia</a>
+        <a href="#casos" class="hover:text-primary">Casos</a>
+        <a href="#contacto" class="px-4 py-2 rounded-xl bg-primary text-white hover:opacity-90">Contáctanos</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-bg text-white pt-28 pb-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 items-center">
+      <div>
+        <p class="text-gold font-semibold tracking-wider uppercase">Innovación Industrial</p>
+        <h1 class="mt-2 text-4xl sm:text-5xl font-extrabold leading-tight">Tecnología aplicada para <span class="text-gold">eficiencia, ahorro y escalamiento</span></h1>
+        <p class="mt-5 text-lg text-slate-200/90">Desde 2019 implementamos soluciones de alto impacto en energía, logística y manufactura. Binacional: EE.UU. y México.</p>
+        <div class="mt-8 flex gap-4">
+          <a href="#divisiones" class="px-5 py-3 rounded-xl bg-gold text-primary font-semibold hover:brightness-95">Explorar soluciones</a>
+          <a href="#contacto" class="px-5 py-3 rounded-xl border border-white/40 hover:border-white">Agenda una consulta</a>
+        </div>
+      </div>
+      <div class="industrial-grid rounded-3xl h-[380px] border border-white/10 shadow-2xl"></div>
+    </div>
+  </section>
+
+  <section id="divisiones" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold text-center">Nuestras divisiones</h2>
+      <p class="mt-3 text-center text-slate-600 max-w-2xl mx-auto">Integramos IA, automatización y estrategia comercial para resultados medibles.</p>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <article class="p-6 rounded-2xl bg-white border border-slate-200 hover:shadow-lg transition">
+          <h3 class="text-primary font-semibold">Comercialización Global</h3>
+          <p class="mt-2 text-slate-600">Sourcing, evaluación y posicionamiento de productos tecnológicos con ventaja competitiva.</p>
+          <img src="assets/industrial-grid.svg" class="mt-4 rounded-xl border border-slate-200" alt="Comercialización global" />
+        </article>
+        <article class="p-6 rounded-2xl bg-white border border-slate-200 hover:shadow-lg transition">
+          <h3 class="text-primary font-semibold">Energía Inteligente</h3>
+          <p class="mt-2 text-slate-600">Compensación de pérdidas eléctricas y optimización del consumo en planta.</p>
+          <img src="assets/hero-bg.svg" class="mt-4 rounded-xl border border-slate-200" alt="Optimización energética" />
+        </article>
+        <article class="p-6 rounded-2xl bg-white border border-slate-200 hover:shadow-lg transition">
+          <h3 class="text-primary font-semibold">Consultoría Tecnológica</h3>
+          <p class="mt-2 text-slate-600">Automatización, IA aplicada y digitalización end‑to‑end con foco en ROI.</p>
+          <img src="assets/industrial-grid.svg" class="mt-4 rounded-xl border border-slate-200" alt="Consultoría tecnológica" />
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="presencia" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-3xl font-bold">Presencia binacional</h2>
+        <p class="mt-4 text-slate-600">Operamos en el eje EE.UU.–México para ejecutar proyectos industriales con velocidad y soporte local.</p>
+        <ul class="mt-4 space-y-2 text-slate-700">
+          <li>• Florida, EE. UU. — Oficina administrativa</li>
+          <li>• Hidalgo, Texas, EE. UU. — Centro logístico</li>
+          <li>• Monterrey, Nuevo León, México — Operaciones e innovación</li>
+        </ul>
+      </div>
+      <div class="rounded-3xl overflow-hidden border border-slate-200">
+        <img src="assets/hero-bg.svg" alt="Mapa y red industrial" class="w-full h-full object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <section id="casos" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold text-center">Casos de aplicación y beneficios</h2>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="p-6 bg-white rounded-2xl border border-slate-200">
+          <p class="font-semibold text-primary">Optimización energética</p>
+          <p class="mt-2 text-sm text-slate-600">Reducción de consumo 10–25% con compensación y monitoreo inteligente.</p>
+        </div>
+        <div class="p-6 bg-white rounded-2xl border border-slate-200">
+          <p class="font-semibold text-primary">Automatización logística</p>
+          <p class="mt-2 text-sm text-slate-600">Eficiencia operativa +20–40% con IA aplicada y digitalización.</p>
+        </div>
+        <div class="p-6 bg-white rounded-2xl border border-slate-200">
+          <p class="font-semibold text-primary">Escalamiento comercial</p>
+          <p class="mt-2 text-sm text-slate-600">Lanzamiento y posicionamiento binacional de productos tecnológicos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="py-20">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold text-center">Contáctanos</h2>
+      <p class="mt-3 text-center text-slate-600">¿Buscas una solución tecnológica o deseas colaborar? Escríbenos.</p>
+      <form class="mt-8 grid gap-4 p-6 bg-slate-50 rounded-2xl border border-slate-200" action="mailto:info@gbestproducts.com" method="post" enctype="text/plain">
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div><label class="text-sm text-slate-600">Nombre</label><input required type="text" name="nombre" class="mt-1 w-full rounded-xl border-slate-300 focus:border-primary focus:ring-primary" placeholder="Tu nombre"/></div>
+          <div><label class="text-sm text-slate-600">Empresa</label><input type="text" name="empresa" class="mt-1 w-full rounded-xl border-slate-300 focus:border-primary focus:ring-primary" placeholder="Nombre de tu empresa"/></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div><label class="text-sm text-slate-600">Correo</label><input required type="email" name="correo" class="mt-1 w-full rounded-xl border-slate-300 focus:border-primary focus:ring-primary" placeholder="tu@correo.com"/></div>
+          <div><label class="text-sm text-slate-600">País</label><input type="text" name="pais" class="mt-1 w-full rounded-xl border-slate-300 focus:border-primary focus:ring-primary" placeholder="Ej. México, USA"/></div>
+        </div>
+        <div><label class="text-sm text-slate-600">Mensaje</label><textarea required name="mensaje" rows="5" class="mt-1 w-full rounded-xl border-slate-300 focus:border-primary focus:ring-primary" placeholder="Cuéntanos qué necesitas..."></textarea></div>
+        <button type="submit" class="inline-flex justify-center items-center px-5 py-3 rounded-xl bg-primary text-white font-semibold hover:opacity-90">Enviar mensaje</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="border-t border-slate-200 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-slate-600">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div><p class="font-semibold text-slate-800">Global Best Products LLC</p><p class="mt-1">Florida, USA • Hidalgo, TX, USA • Monterrey, NL, México</p></div>
+        <div class="flex items-center gap-6"><a href="#divisiones" class="hover:text-primary">Divisiones</a><a href="#presencia" class="hover:text-primary">Presencia</a><a href="#contacto" class="hover:text-primary">Contacto</a></div>
+      </div>
+      <p class="mt-6">© <span id="year"></span> Global Best Products LLC. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

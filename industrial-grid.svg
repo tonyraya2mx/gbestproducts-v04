@@ -1,0 +1,51 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900'>
+      <rect width='100%' height='100%' fill='#0f172a'/>
+      <g opacity='0.06'>
+        <path d='M0 60 H1600' stroke='#fff' />
+<path d='M0 120 H1600' stroke='#fff' />
+<path d='M0 180 H1600' stroke='#fff' />
+<path d='M0 240 H1600' stroke='#fff' />
+<path d='M0 300 H1600' stroke='#fff' />
+<path d='M0 360 H1600' stroke='#fff' />
+<path d='M0 420 H1600' stroke='#fff' />
+<path d='M0 480 H1600' stroke='#fff' />
+<path d='M0 540 H1600' stroke='#fff' />
+<path d='M0 600 H1600' stroke='#fff' />
+<path d='M0 660 H1600' stroke='#fff' />
+<path d='M0 720 H1600' stroke='#fff' />
+<path d='M0 780 H1600' stroke='#fff' />
+<path d='M0 840 H1600' stroke='#fff' />
+<path d='M60 0 V900' stroke='#fff' />
+<path d='M120 0 V900' stroke='#fff' />
+<path d='M180 0 V900' stroke='#fff' />
+<path d='M240 0 V900' stroke='#fff' />
+<path d='M300 0 V900' stroke='#fff' />
+<path d='M360 0 V900' stroke='#fff' />
+<path d='M420 0 V900' stroke='#fff' />
+<path d='M480 0 V900' stroke='#fff' />
+<path d='M540 0 V900' stroke='#fff' />
+<path d='M600 0 V900' stroke='#fff' />
+<path d='M660 0 V900' stroke='#fff' />
+<path d='M720 0 V900' stroke='#fff' />
+<path d='M780 0 V900' stroke='#fff' />
+<path d='M840 0 V900' stroke='#fff' />
+<path d='M900 0 V900' stroke='#fff' />
+<path d='M960 0 V900' stroke='#fff' />
+<path d='M1020 0 V900' stroke='#fff' />
+<path d='M1080 0 V900' stroke='#fff' />
+<path d='M1140 0 V900' stroke='#fff' />
+<path d='M1200 0 V900' stroke='#fff' />
+<path d='M1260 0 V900' stroke='#fff' />
+<path d='M1320 0 V900' stroke='#fff' />
+<path d='M1380 0 V900' stroke='#fff' />
+<path d='M1440 0 V900' stroke='#fff' />
+<path d='M1500 0 V900' stroke='#fff' />
+<path d='M1560 0 V900' stroke='#fff' />
+      </g>
+      <rect x='80' y='120' width='440' height='280' rx='22' fill='#0A2540'/>
+      <rect x='560' y='120' width='440' height='280' rx='22' fill='#94a3b8'/>
+      <rect x='1040' y='120' width='440' height='280' rx='22' fill='#0A2540'/>
+      <rect x='80' y='440' width='440' height='280' rx='22' fill='#94a3b8'/>
+      <rect x='560' y='440' width='440' height='280' rx='22' fill='#0A2540'/>
+      <rect x='1040' y='440' width='440' height='280' rx='22' fill='#94a3b8'/>
+    </svg>
